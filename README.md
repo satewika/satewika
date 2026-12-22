@@ -1,6 +1,8 @@
 <div align="center">
 
-# Hi, I'm Satwika 🌸
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.gif" width="90" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="90" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="90" alt="">
+
+# Hi, I'm Satwika <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="36" alt="">
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C9466F&center=true&vCenter=true&width=520&lines=Front-End+Developer;I+build+pretty+things+that+are+secure+by+design;Remote+from+Jakarta+(GMT%2B7))](https://satwika-putri.vercel.app/)
 
@@ -10,9 +12,9 @@
 
 </div>
 
-**Front-End Developer at MG Group (remote)** · S.Kom. Cybersecurity, President University
+S.Kom. Cybersecurity, President University
 
-## ✨ Pick a door
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.gif" width="36" alt=""> Pick a door
 
 <details open>
 <summary><b>🚀 Things I've built</b></summary>
@@ -53,3 +55,11 @@ I studied cybersecurity, so I think about how something can be attacked while I'
 Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear written updates, tracked work and no surprises.
 
 </details>
+
+<div align="center">
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="70" alt="">
+
+**Thanks for stopping by!**
+
+</div>
