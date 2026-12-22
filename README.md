@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.gif" width="90" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.gif" width="90" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="90" alt="">
+<img src="https://i.pinimg.com/originals/a3/d6/97/a3d69709008b07c99616d5c78df28bd7.gif" width="160" alt="cute cat">
 
 # Hi, I'm Satwika <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="36" alt="">
 
@@ -10,11 +10,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/satwika-putri/)
 [![Email](https://img.shields.io/badge/Email-say_hello-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satwika.zahrani@gmail.com)
 
+<img src="https://i.pinimg.com/originals/60/90/13/609013682ac2435afbf95bbd50aa6b17.gif" width="220" alt="cute cat">
+
 </div>
 
-S.Kom. Cybersecurity, President University
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.gif" width="36" alt=""> Pick a door
+## Pick a door
 
 <details open>
 <summary><b>🚀 Things I've built</b></summary>
@@ -58,7 +58,7 @@ Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear wr
 
 <div align="center">
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="70" alt="">
+<img src="https://i.pinimg.com/originals/57/76/f9/5776f9432046af782459fed1b16073f8.gif" width="220" alt="cute cat">
 
 **Thanks for stopping by!**
 
