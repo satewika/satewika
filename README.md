@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/c2/16/f5/c216f53c3055d67d1addff463174e906.gif" width="160" alt="black cat">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.gif" width="60" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f490/512.gif" width="100" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="60" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fabb/512.gif" width="70" alt="">
 
-# Hi, I'm Satwika <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="36" alt="">
+# Hi, I'm Satwika <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f33c/512.gif" width="36" alt="">
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C9466F&center=true&vCenter=true&width=520&lines=Front-End+Developer;I+build+pretty+things+that+are+secure+by+design;Remote+from+Jakarta+(GMT%2B7))](https://satwika-putri.vercel.app/)
 
@@ -10,14 +10,14 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/satwika-putri/)
 [![Email](https://img.shields.io/badge/Email-say_hello-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satwika.zahrani@gmail.com)
 
-<img src="https://i.pinimg.com/originals/50/01/17/5001173ba07f6fb0726fe1dca5da2673.gif" width="160" alt="black cat">
+<img src="https://i.pinimg.com/originals/50/01/17/5001173ba07f6fb0726fe1dca5da2673.gif" width="150" alt="black cat">
 
 </div>
 
-## Pick a door
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fab7/512.gif" width="36" alt=""> Pick a door
 
 <details open>
-<summary><b>🚀 Things I've built</b></summary>
+<summary><b>🌷 Things I've built</b></summary>
 <br>
 
 | Project | What it does | Look |
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary><b>🧰 My toolbox</b></summary>
+<summary><b>🌼 My toolbox</b></summary>
 <br>
 
 **Front-end** · TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS<br>
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-<summary><b>🔐 Why security matters to me</b></summary>
+<summary><b>🍀 Why security matters to me</b></summary>
 <br>
 
 I studied cybersecurity, so I think about how something can be attacked while I'm still building it.
@@ -49,7 +49,7 @@ I studied cybersecurity, so I think about how something can be attacked while I'
 </details>
 
 <details>
-<summary><b>💌 Working with me</b></summary>
+<summary><b>🌹 Working with me</b></summary>
 <br>
 
 Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear written updates, tracked work and no surprises.
@@ -58,7 +58,7 @@ Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear wr
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/7f/87/59/7f8759cec1cbb96eff89056056c3563e.gif" width="160" alt="black cat">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="50" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f339/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f41d/512.gif" width="50" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f344/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f41e/512.gif" width="50" alt="">
 
 **Thanks for stopping by!**
 
