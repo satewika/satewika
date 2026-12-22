@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.gif" width="60" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f490/512.gif" width="100" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="60" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fabb/512.gif" width="70" alt="">
+<img src="https://i.pinimg.com/originals/bb/cd/4c/bbcd4c38331de510ef39924a3481b1e6.gif" width="150" alt="flower"> <img src="https://i.pinimg.com/originals/4f/9e/34/4f9e34cbe833deb7cfb053e019131215.gif" width="200" alt="flower"> <img src="https://i.pinimg.com/originals/36/25/dd/3625dd0b261a573a3bc6053b567144db.gif" width="150" alt="flower">
 
-# Hi, I'm Satwika <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f33c/512.gif" width="36" alt="">
+# Hi, I'm Satwika
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C9466F&center=true&vCenter=true&width=520&lines=Front-End+Developer;I+build+pretty+things+that+are+secure+by+design;Remote+from+Jakarta+(GMT%2B7))](https://satwika-putri.vercel.app/)
 
@@ -10,11 +10,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/satwika-putri/)
 [![Email](https://img.shields.io/badge/Email-say_hello-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satwika.zahrani@gmail.com)
 
-<img src="https://i.pinimg.com/originals/50/01/17/5001173ba07f6fb0726fe1dca5da2673.gif" width="150" alt="black cat">
+<img src="https://i.pinimg.com/originals/76/f6/75/76f675a861c5a5d13edff7490d97af16.gif" width="320" alt="flower">
 
 </div>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fab7/512.gif" width="36" alt=""> Pick a door
+## Pick a door
 
 <details open>
 <summary><b>🌷 Things I've built</b></summary>
@@ -58,7 +58,7 @@ Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear wr
 
 <div align="center">
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="50" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f339/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f41d/512.gif" width="50" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f344/512.gif" width="70" alt=""> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f41e/512.gif" width="50" alt="">
+<img src="https://i.pinimg.com/originals/63/7b/c4/637bc4e5ab41700e49499b4c8b52a49f.gif" width="180" alt="flower"> <img src="https://i.pinimg.com/originals/ba/fa/32/bafa32123ed8908df11c9756ca527471.gif" width="150" alt="flower">
 
 **Thanks for stopping by!**
 
