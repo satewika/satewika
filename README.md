@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/a3/d6/97/a3d69709008b07c99616d5c78df28bd7.gif" width="160" alt="cute cat">
+<img src="https://i.pinimg.com/originals/c2/16/f5/c216f53c3055d67d1addff463174e906.gif" width="160" alt="black cat">
 
 # Hi, I'm Satwika <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="36" alt="">
 
@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/satwika-putri/)
 [![Email](https://img.shields.io/badge/Email-say_hello-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satwika.zahrani@gmail.com)
 
-<img src="https://i.pinimg.com/originals/60/90/13/609013682ac2435afbf95bbd50aa6b17.gif" width="220" alt="cute cat">
+<img src="https://i.pinimg.com/originals/50/01/17/5001173ba07f6fb0726fe1dca5da2673.gif" width="160" alt="black cat">
 
 </div>
 
@@ -58,7 +58,7 @@ Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear wr
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/57/76/f9/5776f9432046af782459fed1b16073f8.gif" width="220" alt="cute cat">
+<img src="https://i.pinimg.com/originals/7f/87/59/7f8759cec1cbb96eff89056056c3563e.gif" width="160" alt="black cat">
 
 **Thanks for stopping by!**
 
