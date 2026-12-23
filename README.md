@@ -70,7 +70,7 @@ Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear wr
 
 ## 🌹 Trophies
 
-<img src="https://github-trophies.vercel.app/?username=satewika&theme=dracula&column=4&no-frame=true&no-bg=true" alt="GitHub trophies">
+<img src="https://github-trophies.vercel.app/?username=satewika&theme=dracula&column=5&rank=-%3F&no-frame=true&no-bg=true" alt="GitHub trophies">
 
 </div>
 
