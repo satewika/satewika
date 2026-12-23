@@ -43,8 +43,8 @@
 | **Fleur de Lune** | Interactive bouquet studio (design concept) | [Code](https://github.com/satewika/fleur-de-lune) |
 | **QuickPost** | Simple app to create and read posts (team project) | [Live](https://corequickpost.netlify.app) · [Code](https://github.com/Core-KADA-2025/QuickPost) |
 | **Presuniv Chat** | Chat app for President University students (Java, Android) | [Story](https://satwika-putri.vercel.app/projects/presuniv-chat) |
-| **Titipin** | Pre-order app where buyers pack a virtual suitcase (Angular demo with sample data) | Private |
-| **Yogi Bordir** | Website for an embroidery business, with admin pages (PHP, team project) | [Code](https://github.com/YOGI-BORDIR/yogi-bordir) |
+| **Titipin** | Jastip / pre-order app where buyers pack a virtual suitcase (Angular demo with sample data) | Private |
+| **Yogi Bordir** | Client website for an embroidery business, with admin pages (PHP, team project) | [Code](https://github.com/YOGI-BORDIR/yogi-bordir) |
 
 </details>
 
