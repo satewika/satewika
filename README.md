@@ -20,8 +20,8 @@
 
 | Category | Tools |
 |:---|:---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,java,python,html,css&theme=dark" height="40" alt="ts,js,java,python,html,css"> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=react,tailwind,threejs,androidstudio&theme=dark" height="40" alt="react,tailwind,threejs,androidstudio"> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,java,python,php,html,css,sass&theme=dark" height="40" alt="ts,js,java,python,php,html,css,sass"> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react,angular,tailwind,threejs,androidstudio&theme=dark" height="40" alt="react,angular,tailwind,threejs,androidstudio"> |
 | **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase&theme=dark" height="40" alt="nodejs,express,mongodb,mysql,supabase"> |
 | **Cloud** | <img src="https://skillicons.dev/icons?i=azure,aws,vercel,netlify,docker&theme=dark" height="40" alt="azure,aws,vercel,netlify,docker"> |
 | **Workflow** | <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="40" alt="git,github,gitlab"> |
@@ -37,12 +37,14 @@
 
 | Project | What it does | Look |
 |---|---|---|
-| **SAKURA** | Cloud archive that replaces paper records at a school | [Live](https://sakuradms.com/) |
+| **SAKURA** | Cloud archive that replaces paper records at a school | [Live](https://sakuradms.com/) · [Frontend](https://github.com/SAKURA-DMS/sakura-frontend) · [Backend](https://github.com/SAKURA-DMS/sakura-backend) |
 | **PennyPal** | AI money manager with receipt scanning | [Live](https://core-pennypal.vercel.app/) · [Code](https://github.com/Core-KADA-2025/PennyPal) |
 | **FocusHQ** | Gamified productivity dashboard in an isometric house | [Story](https://satwika-putri.vercel.app/projects/focushq) |
 | **Fleur de Lune** | Interactive bouquet studio (design concept) | [Code](https://github.com/satewika/fleur-de-lune) |
 | **QuickPost** | Simple app to create and read posts (team project) | [Live](https://corequickpost.netlify.app) · [Code](https://github.com/Core-KADA-2025/QuickPost) |
 | **Presuniv Chat** | Chat app for President University students (Java, Android) | [Story](https://satwika-putri.vercel.app/projects/presuniv-chat) |
+| **Titipin** | Pre-order app where buyers pack a virtual suitcase (Angular demo with sample data) | Private |
+| **Yogi Bordir** | Website for an embroidery business, with admin pages (PHP, team project) | [Code](https://github.com/YOGI-BORDIR/yogi-bordir) |
 
 </details>
 
@@ -68,9 +70,9 @@ Based in Jakarta (GMT+7), flexible overlap with APAC, EU and US. I like clear wr
 
 <img src="https://github-readme-stats.vercel.app/api?username=satewika&show_icons=true&theme=rose_pine&hide_border=true" height="165" alt="GitHub stats"> 
 
-**Languages across my repositories (public and private)**
+**Languages across my own and team repositories**
 
-<img src="https://img.shields.io/badge/TypeScript-8_repos-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript: 8 repos"> <img src="https://img.shields.io/badge/JavaScript-5_repos-B8860B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript: 5 repos"> <img src="https://img.shields.io/badge/HTML-3_repos-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML: 3 repos"> <img src="https://img.shields.io/badge/Python-1_repo-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python: 1 repo">
+<img src="https://img.shields.io/badge/TypeScript-9_repos-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript: 9 repos"> <img src="https://img.shields.io/badge/JavaScript-7_repos-B8860B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript: 7 repos"> <img src="https://img.shields.io/badge/HTML-4_repos-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML: 4 repos"> <img src="https://img.shields.io/badge/Python-1_repo-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python: 1 repo"> <img src="https://img.shields.io/badge/PHP-1_repo-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP: 1 repo"> <img src="https://img.shields.io/badge/SCSS-1_repo-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS: 1 repo">
 
 <img src="https://streak-stats.demolab.com?user=satewika&theme=rose_pine&hide_border=true" height="165" alt="Contribution streak">
 
