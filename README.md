@@ -14,6 +14,16 @@
 
 </div>
 
+## My garden of tools
+
+<table>
+<tr><td width="170" align="center"><img src="https://i.pinimg.com/originals/bb/cd/4c/bbcd4c38331de510ef39924a3481b1e6.gif" width="110" alt="flower"></td><td align="left"><b>🌷 Languages I plant</b><br><br><img src="https://skillicons.dev/icons?i=ts,js,java,python,html,css&theme=light" alt="ts,js,java,python,html,css"></td></tr>
+<tr><td align="right"><b>🌼 Front-end blooms</b><br><br><img src="https://skillicons.dev/icons?i=react,tailwind,threejs,androidstudio&theme=light" alt="react,tailwind,threejs,androidstudio"><br><br><img src="https://img.shields.io/badge/Responsive_Design-C9466F?style=for-the-badge" alt="Responsive Design"> <img src="https://img.shields.io/badge/REST_APIs-7A4E9E?style=for-the-badge" alt="REST APIs"> <img src="https://img.shields.io/badge/UI%2FUX-D9779F?style=for-the-badge" alt="UI%2FUX"></td><td width="170" align="center"><img src="https://i.pinimg.com/originals/4f/9e/34/4f9e34cbe833deb7cfb053e019131215.gif" width="130" alt="flower"></td></tr>
+<tr><td width="170" align="center"><img src="https://i.pinimg.com/originals/36/25/dd/3625dd0b261a573a3bc6053b567144db.gif" width="120" alt="flower"></td><td align="left"><b>🌿 Back-end roots</b><br><br><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase&theme=light" alt="nodejs,express,mongodb,mysql,supabase"><br><br><img src="https://img.shields.io/badge/OAuth_2.0-5B7F4A?style=for-the-badge" alt="OAuth 2.0"> <img src="https://img.shields.io/badge/Tesseract_OCR-8A6D3B?style=for-the-badge" alt="Tesseract OCR"></td></tr>
+<tr><td align="right"><b>🌤️ Cloud and workflow</b><br><br><img src="https://skillicons.dev/icons?i=azure,aws,vercel,docker,git,github,gitlab&theme=light" alt="azure,aws,vercel,docker,git,github,gitlab"><br><br><img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge" alt="Azure DevOps"> <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge" alt="AWS EC2"></td><td width="170" align="center"><img src="https://i.pinimg.com/originals/63/7b/c4/637bc4e5ab41700e49499b4c8b52a49f.gif" width="130" alt="flower"></td></tr>
+<tr><td width="170" align="center"><img src="https://i.pinimg.com/originals/ba/fa/32/bafa32123ed8908df11c9756ca527471.gif" width="100" alt="flower"></td><td align="left"><b>🌹 Security thorns</b><br><br><img src="https://skillicons.dev/icons?i=kali&theme=light" alt="kali"><br><br><img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" alt="Nmap"> <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"> <img src="https://img.shields.io/badge/Autopsy-444444?style=for-the-badge" alt="Autopsy"> <img src="https://img.shields.io/badge/OSINT-8B1E3F?style=for-the-badge" alt="OSINT"></td></tr>
+</table>
+
 ## Pick a door
 
 <details open>
@@ -26,17 +36,6 @@
 | **PennyPal** | AI money manager with receipt scanning | [Live](https://core-pennypal.vercel.app/) · [Code](https://github.com/Core-KADA-2025/PennyPal) |
 | **FocusHQ** | Gamified productivity dashboard in an isometric house | [Story](https://satwika-putri.vercel.app/projects/focushq) |
 | **Fleur de Lune** | Interactive bouquet studio (design concept) | [Code](https://github.com/satewika/fleur-de-lune) |
-
-</details>
-
-<details>
-<summary><b>🌼 My toolbox</b></summary>
-<br>
-
-**Front-end** · TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS<br>
-**Back-end** · Node.js, Express, MongoDB, OAuth 2.0<br>
-**Cloud & workflow** · Azure, AWS EC2, Vercel, Docker, GitLab, Azure DevOps<br>
-**Security** · Kali Linux, Nmap, Burp Suite, Autopsy, OSINT
 
 </details>
 
